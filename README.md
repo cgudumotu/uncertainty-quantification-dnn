@@ -36,13 +36,15 @@ training data (epistemic uncertainty).
   epistemic signal is negligible.
 - The test data are noisier than the training data, which caps every model's coverage on that test
   set. A fair comparison draws both the same way.
-- The Ishigami results (Table 34) cannot be reproduced from the surviving notebooks.
+- The Ishigami results (Table 34) cannot be reproduced from the surviving notebooks, so the
+  erratum withdraws them.
 
 ## Results
 
 Corrected values come from re-running the thesis notebooks' code with fixed seeds: 10 runs per model,
 sigma computed by the law of total variance, the band still mu ± 2 sigma, on the same test set as the
-thesis. They are under review with the erratum.
+thesis. The erratum, approved on 30 November 2026, gives every number with its spread over the
+runs and the command that reproduces them.
 
 ### Coverage of the "95%" band (Table 32)
 
@@ -81,8 +83,9 @@ true curve itself).
 
 Published: 76.18% of test points inside the band (95.65% inside the training range, 39.74% outside),
 over 30 runs. These numbers cannot be reproduced: the notebook that produced them was not found, and
-the surviving notebooks use a different setup. Corrected copies of four surviving notebooks are in
-`corrigendum/` and will be re-run.
+the surviving notebooks use a different setup, so the erratum withdraws Table 34 and the Ishigami
+figures. Corrected copies of four surviving notebooks are in `corrigendum/`; they come from the
+different setup, so they do not replace Table 34.
 
 ## Repository
 
